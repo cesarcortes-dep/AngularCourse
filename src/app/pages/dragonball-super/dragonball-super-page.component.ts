@@ -3,11 +3,6 @@ import { CharacterList } from '../../components/dragonball/character-list/charac
 import { DragonballCharacterAdd } from '../../components/dragonball/dragonball-character-add/dragonball-character-add';
 import { DragonBallService } from '../../services/dragonball.service';
 
-interface Character {
-  id: number;
-  name: string;
-  power: number;
-}
 
 @Component({
   selector: 'app-dragonball-super-page.component',
